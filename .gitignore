@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+.next/
+.env.local
+
+# Mac
+.DS_Store
+
+# Uploads
+uploads/
